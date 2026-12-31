@@ -1,0 +1,19 @@
+{
+  "name": "برنامج المدير — كاشير بلاس",
+  "short_name": "مدير كاشير بلاس",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#06402f",
+  "theme_color": "#075c43",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
